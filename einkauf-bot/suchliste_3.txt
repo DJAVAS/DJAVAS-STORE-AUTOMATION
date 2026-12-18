@@ -1,0 +1,7 @@
+# Einkaufs-Bot 3 – Suchliste (gehört zu TELEGRAM_TOKEN_EINKAUF_3)
+# Eine Suche pro Zeile:   Suchbegriff | Preis
+# Preis:  80  = bis 80 €   ·   100- = ab 100 €   ·   20-80 = von 20 bis 80 €   ·   leer = egal
+# Optional dahinter die Plattform: vinted oder kleinanzeigen
+# (ohne Angabe: vinted und kleinanzeigen)
+# Zeilen mit # am Anfang werden ignoriert. Änderungen gelten ab der nächsten Prüfung, kein Neustart nötig.
+

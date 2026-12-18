@@ -1,0 +1,23 @@
+# Einkaufs-Bot 2 – Suchliste (gehört zu TELEGRAM_TOKEN_EINKAUF_2)
+# Eine Suche pro Zeile:   Suchbegriff | Preis
+# Preis:  80  = bis 80 €   ·   100- = ab 100 €   ·   20-80 = von 20 bis 80 €   ·   leer = egal
+# Optional dahinter die Plattform: vinted oder kleinanzeigen
+# (ohne Angabe: vinted und kleinanzeigen)
+# Zeilen mit # am Anfang werden ignoriert. Änderungen gelten ab der nächsten Prüfung, kein Neustart nötig.
+
+chrome hearts | 100-800 | vinted, kleinanzeigen | kleidung
+moncler | 100-300 | vinted, kleinanzeigen | jacken
+moncler | 60-180 | vinted, kleinanzeigen | knitwear
+prada sport | 30-150 | vinted, kleinanzeigen | kleidung
+prada | 60-180 | vinted, kleinanzeigen | kleidung
+prada luna rossa | 60-180 | vinted, kleinanzeigen | kleidung
+dolce & gabbana | 20-120 | vinted, kleinanzeigen | kleidung herren
+raf simons | 40-200 | vinted, kleinanzeigen | kleidung
+helmut lang | 30-150 | vinted, kleinanzeigen | kleidung herren
+maison margiela | 30-150 | vinted, kleinanzeigen | kleidung herren
+rick owens | 40-200 | vinted, kleinanzeigen | kleidung
+number nine | 40-200 | vinted, kleinanzeigen | kleidung
+undercover | 30-150 | vinted, kleinanzeigen | kleidung
+yohji yamamoto | 30-150 | vinted, kleinanzeigen | kleidung
+comme des garcons | 20-120 | vinted, kleinanzeigen | kleidung
+dries van noten | 30-150 | vinted, kleinanzeigen | kleidung

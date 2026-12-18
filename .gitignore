@@ -1,0 +1,14 @@
+# Geheimnisse – niemals ins Repo
+.env
+service_account.json
+*.json.key
+
+# Laufzeitdaten
+.venv/
+logs/
+__pycache__/
+*.pyc
+belege/
+receipts/
+shopify_import_vorschau.csv
+.DS_Store

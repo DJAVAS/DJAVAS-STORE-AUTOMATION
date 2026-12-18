@@ -1,0 +1,16 @@
+# Einkaufs-Bot – Suchliste
+# Eine Suche pro Zeile:   Suchbegriff | Preis
+# Preis:  80  = bis 80 €   ·   20-80 = von 20 bis 80 €   ·   leer = egal
+# Optional dahinter die Plattform: vinted oder kleinanzeigen (ohne Angabe: beide)
+# Zeilen mit # am Anfang werden ignoriert. Änderungen gelten ab der nächsten Prüfung, kein Neustart nötig.
+
+LC4 Cassina | 100- | vinted, kleinanzeigen
+B&B italia couch | 100- | vinted, kleinanzeigen
+Flos Stehlampe | 100- | vinted, kleinanzeigen
+Flos Taccia | 100- | vinted, kleinanzeigen
+Martinelli Luce pipistrello | 100- | vinted, kleinanzeigen
+Louis Poulsen Lampe | 40-140 | vinted, kleinanzeigen
+Ikea SIMRISHAMN | 40-120 | vinted, kleinanzeigen
+Martinelli Luce | 100- | vinted, kleinanzeigen
+LT316 Sfumato floor lamp | 100- | vinted, kleinanzeigen
+Georg Jensen Vase | 50-100 | vinted, kleinanzeigen
